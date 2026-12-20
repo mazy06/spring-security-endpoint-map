@@ -19,7 +19,7 @@
   <img src="docs/apercu-clair.png" alt="Carte des accès : chaque carré est une adresse, rouge si elle est ouverte à tous" width="850">
 </picture>
 
-[Application de bureau](https://github.com/mazy06/spring-security-endpoint-map/releases/tag/desktop-1.0.0) · [Code signing policy](CODE_SIGNING.md)
+[Application de bureau](https://github.com/mazy06/spring-security-endpoint-map/releases/tag/desktop-1.1.0) · [Code signing policy](CODE_SIGNING.md)
 
 </div>
 
